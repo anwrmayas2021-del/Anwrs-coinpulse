@@ -11,13 +11,13 @@ const Header = () => {
     return (
         <header>
             <div className="main-container inner">
-                <Link href="/">
+                <Link href="/public">
                     <Image src="/logo.svg" alt="CoinPulse logo" width={132} height={40} />
                 </Link>
 
                 <nav>
                     <Link
-                        href="/"
+                        href="/public"
                         className={cn('nav-link', {
                             'is-active': pathname === '/',
                             'is-home': true,
